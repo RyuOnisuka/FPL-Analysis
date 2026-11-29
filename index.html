@@ -8,10 +8,10 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <meta name="version" content="20261129_2150">
+    <meta name="version" content="20261129_2335">
     
     <!-- Load embedded initial dataset (Ensures 100% offline & local file:// support) -->
-    <script src="fpl_data.js?v=20261129_2150"></script>
+    <script src="fpl_data.js?v=20261129_2335"></script>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -327,7 +327,7 @@
                         <span class="brand-gradient-text text-transparent bg-clip-text bg-gradient-to-r from-violet-700 via-teal-700 to-sky-700">FPL Strategy Dashboard</span>
                         <span id="current-gw-status-badge" class="text-xs bg-amber-100 text-amber-950 px-2.5 py-0.5 rounded-full border border-amber-300 font-bold">GW<span id="current-gw-label">12</span> Live ⚡</span>
                     </h1>
-                    <p class="text-xs text-slate-600">Team: <span id="header-team-name" class="text-slate-900 font-semibold">Keekee</span> | Manager: <span id="header-manager-name" class="text-slate-700 font-medium">Ryu Onizuka</span> <span id="header-updated-time" class="text-[11px] text-sky-900 ml-1.5 bg-sky-100/90 px-2 py-0.5 rounded-md border border-sky-300 font-medium">อัปเดตล่าสุด: GW12 Live (655 แต้ม)</span></p>
+                    <p class="text-xs text-slate-600">Team: <span id="header-team-name" class="text-slate-900 font-semibold">Keekee</span> | Manager: <span id="header-manager-name" class="text-slate-700 font-medium">Ryu Onizuka</span> <span id="header-updated-time" class="text-[11px] text-sky-900 ml-1.5 bg-sky-100/90 px-2 py-0.5 rounded-md border border-sky-300 font-medium">อัปเดตล่าสุด: GW12 Live (671 แต้ม)</span></p>
                 </div>
             </div>
 
@@ -374,21 +374,21 @@
             <div class="glass-card bg-emerald-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-emerald-400">
                 <span class="text-xs text-slate-600 font-medium">คะแนนรวม (Overall)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-overall-pts" class="text-xl font-black text-emerald-950">655</span>
+                    <span id="stat-overall-pts" class="text-xl font-black text-emerald-950">671</span>
                     <span class="text-[11px] text-emerald-800 font-semibold">pts</span>
                 </div>
             </div>
             <div class="glass-card bg-sky-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-sky-400">
                 <span class="text-xs text-slate-600 font-medium">คะแนน GW<span id="stat-gw-num">12</span></span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-gw-pts" class="text-xl font-black text-sky-900">31</span>
+                    <span id="stat-gw-pts" class="text-xl font-black text-sky-900">47</span>
                     <span id="stat-gw-avg-badge" class="text-[10px] text-sky-800 font-semibold">Avg 11 • Live</span>
                 </div>
             </div>
             <div class="glass-card bg-rose-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-rose-400">
                 <span class="text-xs text-slate-600 font-medium">อันดับรวม (Overall Rank)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-overall-rank" class="text-base font-bold text-rose-950">3.2M</span>
+                    <span id="stat-overall-rank" class="text-base font-bold text-rose-950">2.9M</span>
                     <i class="fa-solid fa-arrow-trend-up text-xs text-emerald-600"></i>
                 </div>
             </div>
@@ -1242,8 +1242,8 @@
             let html = '';
             if (nextGw === 13) {
                 html = `
-                    <p>🔥 <strong>GW12 Live ⚡ กวาดแล้ว 31 แต้ม (พักครึ่ง • ชนะค่าเฉลี่ยโลก 11 ขาดลอย +20p!):</strong> ดีล <strong>Gvardiol ➔ Bogle (£4.8m • LEE)</strong> เข้าเป้าทันที (<strong>5 แต้ม + คลีนชีต</strong>!) บวกคู่หูบอร์นมัธระเบิดฟอร์มตั้งแต่ครึ่งแรก <strong>Tavernier (9p • ยิง + 3 โบนัส!)</strong> + <strong>Evanilson (6p • แอสซิสต์ + 2 โบนัส!)</strong> พาทีมขยับขึ้น <strong>#6 ตารางรวม (655p)</strong> และรั้ง <strong>#4 Phase 2 (83p)</strong>!</p>
-                    <p>⚡ <strong>ลุ้นครึ่งหลัง + คู่ 23:30 น. (ARS vs MCI):</strong> ตอนนี้ <strong>TOT นำ SUN 1-0</strong> (ครึ่งหลังลุ้น <strong>Kinský + Van Hecke</strong> บวกคลีนชีตคู่อีก <strong>+10 แต้ม</strong>!) และ <strong>23:30 น.</strong> ยังเหลือ <strong>Haaland + Ødegaard</strong> ลงสนามอีก 2 คน!</p>
+                    <p>🚀 <strong>ทะยานเข้า Top 3 ล้านของโลก (2.9M) + แซงขึ้น #5 ตารางรวม SMBC (671p)!:</strong> GW12 กวาดไปแล้ว <strong>47 แต้ม</strong> จากคลีนชีตคู่สเปอร์ส <strong>Van Hecke (7p) + Kinský (6p)</strong> และคู่หูบอร์นมัธ <strong>Tavernier (10p • ยิง + 3 โบนัส!) + Evanilson (7p • แอสซิสต์ + 2 โบนัส!)</strong> บวกตัวใหม่ <strong>Bogle (5p)</strong>!</p>
+                    <p>⚡ <strong>กำลังเตะสดคู่เอก ARS vs MCI (23:30 น.):</strong> ทั้ง <strong>Haaland (XI)</strong> และ <strong>Ødegaard (XI)</strong> ลงตัวจริงทั้งคู่! ตอนนี้ใน Phase 2 เรามี <strong>99 แต้ม (#4)</strong> ห่างที่ 3 แค่ 3 แต้ม และห่างที่ 2 แค่ 5 แต้ม (ข่าวดีเพิ่มเติม: <strong>Raya หายเจ็บกลับมาลงตัวจริงแล้ว</strong>!)</p>
                     <p>🚨 <strong>เตรียมรับมือเกมกลางสัปดาห์ GW13 (เดดไลน์เช้ามืดพุธ 2 ธ.ค. 01:30 น. • มี 2 FTs + งบ £3.0m!):</strong> Bogle ติดแบน 1 นัดเกมเยือน MCI (ดรอปสำรองพอดี) ➔ แนะนำใช้ <strong>1 FT สลับ Ødegaard (£6.7m • เยือน BRE) ➔ Wirtz (£7.4m • LIV เปิดบ้านรับ SUN [H, FDR 2]!)</strong> เหลืองบ £2.3m + เก็บอีก 1 FT สะสมเป็น <strong>2 FTs</strong> พร้อมใส่กัปตัน <strong>Haaland (C • เหย้า LEE)</strong>!</p>
                 `;
             } else if (nextGw === 12) {

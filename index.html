@@ -8,10 +8,10 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <meta name="version" content="20261129_2335">
+    <meta name="version" content="20261130_2335">
     
     <!-- Load embedded initial dataset (Ensures 100% offline & local file:// support) -->
-    <script src="fpl_data.js?v=20261129_2335"></script>
+    <script src="fpl_data.js?v=20261130_2335"></script>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -325,9 +325,9 @@
                 <div>
                     <h1 class="text-base lg:text-lg font-bold tracking-wide flex flex-wrap items-center gap-2">
                         <span class="brand-gradient-text text-transparent bg-clip-text bg-gradient-to-r from-violet-700 via-teal-700 to-sky-700">FPL Strategy Dashboard</span>
-                        <span id="current-gw-status-badge" class="text-xs bg-amber-100 text-amber-950 px-2.5 py-0.5 rounded-full border border-amber-300 font-bold">GW<span id="current-gw-label">12</span> Live ⚡</span>
+                        <span id="current-gw-status-badge" class="text-xs bg-emerald-100 text-emerald-900 px-2.5 py-0.5 rounded-full border border-emerald-300 font-semibold">GW<span id="current-gw-label">12</span> Official ✅</span>
                     </h1>
-                    <p class="text-xs text-slate-600">Team: <span id="header-team-name" class="text-slate-900 font-semibold">Keekee</span> | Manager: <span id="header-manager-name" class="text-slate-700 font-medium">Ryu Onizuka</span> <span id="header-updated-time" class="text-[11px] text-sky-900 ml-1.5 bg-sky-100/90 px-2 py-0.5 rounded-md border border-sky-300 font-medium">อัปเดตล่าสุด: GW12 Live (671 แต้ม)</span></p>
+                    <p class="text-xs text-slate-600">Team: <span id="header-team-name" class="text-slate-900 font-semibold">Keekee</span> | Manager: <span id="header-manager-name" class="text-slate-700 font-medium">Ryu Onizuka</span> <span id="header-updated-time" class="text-[11px] text-sky-900 ml-1.5 bg-sky-100/90 px-2 py-0.5 rounded-md border border-sky-300 font-medium">อัปเดตล่าสุด: GW12 Official (679 แต้ม)</span></p>
                 </div>
             </div>
 
@@ -374,28 +374,28 @@
             <div class="glass-card bg-emerald-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-emerald-400">
                 <span class="text-xs text-slate-600 font-medium">คะแนนรวม (Overall)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-overall-pts" class="text-xl font-black text-emerald-950">671</span>
+                    <span id="stat-overall-pts" class="text-xl font-black text-emerald-950">679</span>
                     <span class="text-[11px] text-emerald-800 font-semibold">pts</span>
                 </div>
             </div>
             <div class="glass-card bg-sky-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-sky-400">
                 <span class="text-xs text-slate-600 font-medium">คะแนน GW<span id="stat-gw-num">12</span></span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-gw-pts" class="text-xl font-black text-sky-900">47</span>
-                    <span id="stat-gw-avg-badge" class="text-[10px] text-sky-800 font-semibold">Avg 11 • Live</span>
+                    <span id="stat-gw-pts" class="text-xl font-black text-sky-900">55</span>
+                    <span id="stat-gw-avg-badge" class="text-[10px] text-sky-800 font-semibold">Avg 46</span>
                 </div>
             </div>
             <div class="glass-card bg-rose-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-rose-400">
                 <span class="text-xs text-slate-600 font-medium">อันดับรวม (Overall Rank)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-overall-rank" class="text-base font-bold text-rose-950">2.9M</span>
+                    <span id="stat-overall-rank" class="text-base font-bold text-rose-950">3.1M</span>
                     <i class="fa-solid fa-arrow-trend-up text-xs text-emerald-600"></i>
                 </div>
             </div>
             <div class="glass-card bg-amber-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-amber-400">
                 <span class="text-xs text-slate-600 font-medium">มูลค่าทีม (Team Value)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-team-value" class="text-lg font-bold text-amber-950">£102.4m</span>
+                    <span id="stat-team-value" class="text-lg font-bold text-amber-950">£102.6m</span>
                     <i class="fa-solid fa-coins text-xs text-amber-600"></i>
                 </div>
             </div>
@@ -1242,9 +1242,9 @@
             let html = '';
             if (nextGw === 13) {
                 html = `
-                    <p>🚀 <strong>ทะยานเข้า Top 3 ล้านของโลก (2.9M) + แซงขึ้น #5 ตารางรวม SMBC (671p)!:</strong> GW12 กวาดไปแล้ว <strong>47 แต้ม</strong> จากคลีนชีตคู่สเปอร์ส <strong>Van Hecke (7p) + Kinský (6p)</strong> และคู่หูบอร์นมัธ <strong>Tavernier (10p • ยิง + 3 โบนัส!) + Evanilson (7p • แอสซิสต์ + 2 โบนัส!)</strong> บวกตัวใหม่ <strong>Bogle (5p)</strong>!</p>
-                    <p>⚡ <strong>กำลังเตะสดคู่เอก ARS vs MCI (23:30 น.):</strong> ทั้ง <strong>Haaland (XI)</strong> และ <strong>Ødegaard (XI)</strong> ลงตัวจริงทั้งคู่! ตอนนี้ใน Phase 2 เรามี <strong>99 แต้ม (#4)</strong> ห่างที่ 3 แค่ 3 แต้ม และห่างที่ 2 แค่ 5 แต้ม (ข่าวดีเพิ่มเติม: <strong>Raya หายเจ็บกลับมาลงตัวจริงแล้ว</strong>!)</p>
-                    <p>🚨 <strong>เตรียมรับมือเกมกลางสัปดาห์ GW13 (เดดไลน์เช้ามืดพุธ 2 ธ.ค. 01:30 น. • มี 2 FTs + งบ £3.0m!):</strong> Bogle ติดแบน 1 นัดเกมเยือน MCI (ดรอปสำรองพอดี) ➔ แนะนำใช้ <strong>1 FT สลับ Ødegaard (£6.7m • เยือน BRE) ➔ Wirtz (£7.4m • LIV เปิดบ้านรับ SUN [H, FDR 2]!)</strong> เหลืองบ £2.3m + เก็บอีก 1 FT สะสมเป็น <strong>2 FTs</strong> พร้อมใส่กัปตัน <strong>Haaland (C • เหย้า LEE)</strong>!</p>
+                    <p>🎉 <strong>GW12 Official ✅ กวาด 55 แต้ม (ลูกศรเขียว 4 สัปดาห์ติด • ชนะค่าเฉลี่ยโลก 46 อยู่ +9p!):</strong> <strong>Tavernier (10p)</strong>, <strong>Haaland (9p • ยิง+3 โบนัส!)</strong>, <strong>Van Hecke (7p)</strong>, <strong>Evanilson (7p)</strong>, <strong>Kinský (6p)</strong> และตัวใหม่ <strong>Bogle (5p)</strong> พาทีมยึด <strong>#5 ตารางรวม SMBC (679p)</strong> และจี้ที่ 3 Phase 2 แค่ <strong>2 แต้ม (107p)</strong> พร้อมมูลค่าทีมสูงสุดใหม่ <strong>£102.6m</strong>!</p>
+                    <p>🚨 <strong>เดดไลน์กลางสัปดาห์ GW13 คืนพรุ่งนี้ (เช้ามืดพุธ 2 ธ.ค. 01:30 น.) — มี 2 FTs + งบ £3.0m!:</strong> ดรอป <strong>Bogle (แบน 1 นัดเยือน MCI)</strong> และ <strong>Raya/Konsa (เยือน BRE)</strong> ไว้สำรอง ➔ <strong>สูตร 1 (แนะนำ ⭐)</strong> ใช้ 1 FT ขาย <strong>Ødegaard (£6.7m • เยือน BRE [FDR 4]) ➔ Florian Wirtz (£7.6m • LIV Form 9.0 เปิดแอนฟิลด์รับ SUN [H, FDR 2]!)</strong> เหลืองบ £2.1m + เก็บอีก 1 FT สะสมเป็น <strong>2 FTs ใน GW14</strong>!</p>
+                    <p>👑 <strong>จัด 11 ตัวจริง &amp; กัปตัน GW13:</strong> ส่ง <strong>Kinský + Van Hecke (เหย้า FUL, FDR 2)</strong> และ <strong>Rogers + Colwill (เหย้า CRY, FDR 2)</strong> ลงตัวจริง พร้อมคืนปลอกแขนกัปตันให้ <strong>Erling Haaland (C • เปิดบ้านรับ LEE)</strong> และรองกัปตัน <strong>Wirtz / N.Jackson (VC)</strong>!</p>
                 `;
             } else if (nextGw === 12) {
                 html = `
@@ -1963,17 +1963,17 @@
             const odegaard = (fplData?.bootstrap?.elements || []).find(p => p.id === 15 || p.web_name === 'Ødegaard');
             const wirtz = (fplData?.bootstrap?.elements || []).find(p => p.id === 366 || p.web_name === 'Wirtz');
             const colwill = (fplData?.bootstrap?.elements || []).find(p => p.id === 149 || p.web_name === 'Colwill');
-            const vuskovic = (fplData?.bootstrap?.elements || []).find(p => p.id === 504 || p.web_name === 'Vuskovic');
+            const araujo = (fplData?.bootstrap?.elements || []).find(p => p.id === 579 || p.web_name === 'Araujo');
 
             const oPrice = odegaard ? (odegaard.now_cost / 10).toFixed(1) : '6.7';
-            const wPrice = wirtz ? (wirtz.now_cost / 10).toFixed(1) : '7.4';
-            const wForm = wirtz?.form || '8.0';
+            const wPrice = wirtz ? (wirtz.now_cost / 10).toFixed(1) : '7.6';
+            const wForm = wirtz?.form || '9.0';
             const wBank = (bank + parseFloat(oPrice) - parseFloat(wPrice)).toFixed(1);
 
             const cPrice = colwill ? (colwill.now_cost / 10).toFixed(1) : '4.8';
-            const vPrice = vuskovic ? (vuskovic.now_cost / 10).toFixed(1) : '5.3';
-            const vPts = vuskovic?.total_points || 70;
-            const vBank = (bank + parseFloat(cPrice) - parseFloat(vPrice)).toFixed(1);
+            const aPrice = araujo ? (araujo.now_cost / 10).toFixed(1) : '5.5';
+            const aPts = araujo?.total_points || 51;
+            const aBank = (bank + parseFloat(cPrice) - parseFloat(aPrice)).toFixed(1);
 
             grid.innerHTML = `
                 <div class="glass-card bg-emerald-50/75 p-3.5 rounded-xl border border-emerald-300 hover:border-emerald-500 transition cursor-pointer" onclick="applyPresetTransfer('ODEGAARD_TO_WIRTZ')">
@@ -1985,13 +1985,13 @@
                     <p class="text-[11px] text-slate-600 mt-1">คว้าจอมทัพหงส์แดง (Form ${wForm}) เปิดแอนฟิลด์รับซันเดอร์แลนด์ (FDR 2) เหลืองบอู้ฟู่ <strong>£${wBank}m</strong> + ยังเหลือ ${Math.min(5, ft)} FTs ใน GW${nextGw + 1}!</p>
                 </div>
 
-                <div class="glass-card bg-sky-50/75 p-3.5 rounded-xl border border-sky-300 hover:border-sky-500 transition cursor-pointer" onclick="applyPresetTransfer('COLWILL_TO_VUSKOVIC')">
+                <div class="glass-card bg-sky-50/75 p-3.5 rounded-xl border border-sky-300 hover:border-sky-500 transition cursor-pointer" onclick="applyPresetTransfer('COLWILL_TO_ARAUJO')">
                     <div class="flex justify-between items-center text-xs mb-1.5">
-                        <span class="font-bold text-sky-900">สูตร 2: อัปเกรดแนวรับเป็น Vuskovic (${vPts} แต้ม)</span>
+                        <span class="font-bold text-sky-900">สูตร 2: เสริมแนวรับหงส์แดงรับ SUN (H, FDR 2)</span>
                         <span class="bg-sky-200/80 text-sky-950 border border-sky-300 text-[10px] px-1.5 py-0.5 rounded font-semibold">1/${ft} FT (0 Hit)</span>
                     </div>
-                    <p class="text-xs text-slate-800"><strong>Colwill</strong> (£${cPrice}m • CHE) ➔ <strong>Vuskovic</strong> (£${vPrice}m • BHA)</p>
-                    <p class="text-[11px] text-slate-600 mt-1">อัปเกรดกองหลังสำรองเป็นตัวจริง 90 นาที (${vPts} แต้มรวม) เหลืองบ <strong>£${vBank}m</strong> + เหลือ ${Math.min(5, ft)} FTs ใน GW${nextGw + 1}!</p>
+                    <p class="text-xs text-slate-800"><strong>Colwill</strong> (£${cPrice}m • CHE) ➔ <strong>Araujo</strong> (£${aPrice}m • LIV)</p>
+                    <p class="text-[11px] text-slate-600 mt-1">อัปเกรดกองหลังตัวที่ 5 เป็นเซ็นเตอร์ลิเวอร์พูล (${aPts} แต้มรวม) เปิดบ้านรับ SUN (FDR 2) เหลืองบ <strong>£${aBank}m</strong> (หรือทำคู่กับ Wirtz ใช้ 2 FTs เหลือ £1.4m!)</p>
                 </div>
 
                 <div class="glass-card bg-violet-50/75 p-3.5 rounded-xl border border-violet-300 hover:border-violet-500 transition cursor-pointer" onclick="applyPresetTransfer('ROLL_FT')">
@@ -2180,6 +2180,12 @@
                 if (colwill) selectTransferOut(colwill.id);
                 if (vuskovic) selectTransferIn(vuskovic.id);
                 showToast('จำลอง: ขาย Colwill (£4.8m) ➔ ซื้อ Vuskovic (£5.3m • BHA) เหลืองบ £1.7m!', true);
+            } else if (preset === 'COLWILL_TO_ARAUJO') {
+                const colwill = (fplData?.bootstrap?.elements || []).find(p => p.id === 149 || p.web_name === 'Colwill');
+                const araujo = (fplData?.bootstrap?.elements || []).find(p => p.id === 579 || p.web_name === 'Araujo');
+                if (colwill) selectTransferOut(colwill.id);
+                if (araujo) selectTransferIn(araujo.id);
+                showToast('จำลองสูตร 2: ขาย Colwill (£4.8m) ➔ ซื้อ Araujo (£5.5m • LIV รับ SUN H) เหลืองบ £2.3m!', true);
             } else if (preset === 'ODEGAARD_TO_WIRTZ') {
                 const odegaard = (fplData?.bootstrap?.elements || []).find(p => p.id === 15 || p.web_name === 'Ødegaard');
                 const wirtz = (fplData?.bootstrap?.elements || []).find(p => p.id === 366 || p.web_name === 'Wirtz');

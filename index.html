@@ -8,10 +8,10 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <meta name="version" content="20261205_0255">
+    <meta name="version" content="20261207_1550">
     
     <!-- Load embedded initial dataset (Ensures 100% offline & local file:// support) -->
-    <script src="fpl_data.js?v=20261205_0255"></script>
+    <script src="fpl_data.js?v=20261207_1550"></script>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -325,9 +325,9 @@
                 <div>
                     <h1 class="text-base lg:text-lg font-bold tracking-wide flex flex-wrap items-center gap-2">
                         <span class="brand-gradient-text text-transparent bg-clip-text bg-gradient-to-r from-violet-700 via-teal-700 to-sky-700">FPL Strategy Dashboard</span>
-                        <span id="current-gw-status-badge" class="text-xs bg-emerald-100 text-emerald-900 px-2.5 py-0.5 rounded-full border border-emerald-300 font-semibold">GW<span id="current-gw-label">13</span> Official ✅</span>
+                        <span id="current-gw-status-badge" class="text-xs bg-emerald-100 text-emerald-900 px-2.5 py-0.5 rounded-full border border-emerald-300 font-semibold">GW<span id="current-gw-label">14</span> Official ✅</span>
                     </h1>
-                    <p class="text-xs text-slate-600">Team: <span id="header-team-name" class="text-slate-900 font-semibold">Keekee</span> | Manager: <span id="header-manager-name" class="text-slate-700 font-medium">Ryu Onizuka</span> <span id="header-updated-time" class="text-[11px] text-sky-900 ml-1.5 bg-sky-100/90 px-2 py-0.5 rounded-md border border-sky-300 font-medium">อัปเดตล่าสุด: GW13 Official (731 แต้ม)</span></p>
+                    <p class="text-xs text-slate-600">Team: <span id="header-team-name" class="text-slate-900 font-semibold">Keekee</span> | Manager: <span id="header-manager-name" class="text-slate-700 font-medium">Ryu Onizuka</span> <span id="header-updated-time" class="text-[11px] text-sky-900 ml-1.5 bg-sky-100/90 px-2 py-0.5 rounded-md border border-sky-300 font-medium">อัปเดตล่าสุด: GW14 Official (765 แต้ม)</span></p>
                 </div>
             </div>
 
@@ -374,35 +374,35 @@
             <div class="glass-card bg-emerald-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-emerald-400">
                 <span class="text-xs text-slate-600 font-medium">คะแนนรวม (Overall)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-overall-pts" class="text-xl font-black text-emerald-950">731</span>
+                    <span id="stat-overall-pts" class="text-xl font-black text-emerald-950">765</span>
                     <span class="text-[11px] text-emerald-800 font-semibold">pts</span>
                 </div>
             </div>
             <div class="glass-card bg-sky-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-sky-400">
-                <span class="text-xs text-slate-600 font-medium">คะแนน GW<span id="stat-gw-num">13</span></span>
+                <span class="text-xs text-slate-600 font-medium">คะแนน GW<span id="stat-gw-num">14</span></span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-gw-pts" class="text-xl font-black text-sky-900">52</span>
-                    <span id="stat-gw-avg-badge" class="text-[10px] text-sky-800 font-semibold">Avg 43</span>
+                    <span id="stat-gw-pts" class="text-xl font-black text-sky-900">34</span>
+                    <span id="stat-gw-avg-badge" class="text-[10px] text-sky-800 font-semibold">Avg 45</span>
                 </div>
             </div>
             <div class="glass-card bg-rose-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-rose-400">
                 <span class="text-xs text-slate-600 font-medium">อันดับรวม (Overall Rank)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-overall-rank" class="text-base font-bold text-rose-950">2.9M</span>
+                    <span id="stat-overall-rank" class="text-base font-bold text-rose-950">3.4M</span>
                     <i class="fa-solid fa-arrow-trend-up text-xs text-emerald-600"></i>
                 </div>
             </div>
             <div class="glass-card bg-amber-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-amber-400">
                 <span class="text-xs text-slate-600 font-medium">มูลค่าทีม (Team Value)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-team-value" class="text-lg font-bold text-amber-950">£102.5m</span>
+                    <span id="stat-team-value" class="text-lg font-bold text-amber-950">£102.8m</span>
                     <i class="fa-solid fa-coins text-xs text-amber-600"></i>
                 </div>
             </div>
             <div class="glass-card bg-teal-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-teal-400">
                 <span class="text-xs text-slate-600 font-medium">งบในคลัง (Bank)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-bank" class="text-lg font-bold text-teal-950">£2.1m</span>
+                    <span id="stat-bank" class="text-lg font-bold text-teal-950">£3.7m</span>
                     <span class="text-[11px] text-teal-800 font-medium">In Bank</span>
                 </div>
             </div>
@@ -410,7 +410,7 @@
                 <span class="text-xs text-slate-600 font-medium">สิทธิ์เปลี่ยนตัวฟรี (FT)</span>
                 <div class="flex items-baseline justify-between gap-1 mt-1.5 flex-wrap">
                     <span id="stat-free-transfers" class="text-lg font-black text-indigo-950">2 FTs</span>
-                    <span id="stat-ft-badge" class="text-[10px] bg-rose-100 text-rose-900 border border-rose-300 px-1.5 py-0.5 rounded-md font-bold">GW14 วันนี้ 18:00! 🚨</span>
+                    <span id="stat-ft-badge" class="text-[10px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-1.5 py-0.5 rounded-md font-bold">GW15 เสาร์นี้ 20:30! 🔥</span>
                 </div>
             </div>
         </div>
@@ -1240,7 +1240,13 @@
             if (!container) return;
 
             let html = '';
-            if (nextGw === 14) {
+            if (nextGw === 15) {
+                html = `
+                    <p>📊 <strong>สรุปผล GW14 Official (สัปดาห์พลิกล็อก!):</strong> เก็บ <strong>34 แต้ม</strong> (รวม <strong>765p</strong>) แต่ยังเกาะ <strong>#4 Phase 2 (193p • ห่างที่ 3 แค่ 2 แต้ม และที่ 2 แค่ 5 แต้ม!)</strong> และรั้ง <strong>#5 ตารางรวม</strong> ที่สำคัญ <strong>มูลค่าทีมพุ่งสูงสุดใหม่ £102.8m</strong> พร้อม <strong>เงินสดในคลัง £3.7m + 2 FTs</strong> และฟิตครบทั้ง 15 คน!</p>
+                    <p>🔄 <strong>แผนเปลี่ยนตัว GW15 (เสาร์ 12 ธ.ค. 20:30 น. • มี 2 FTs + งบ £3.7m):</strong> <strong>สูตร 1 (แนะนำ ⭐)</strong> ใช้ 1 FT ขาย <strong>Colwill (£4.8m • เยือน MCI [FDR 5]) ➔ Vuskovic (£5.4m • BHA, 85 แต้มรวม • เหย้า EVE/IPS)</strong> เหลืองบ £3.1m + เหลือ <strong>2 FTs ใน GW16</strong>! <em>(หรือใช้เงินในคลังอัปเกรด <strong>N.Jackson ➔ Isak £9.4m • LIV รับ LEE [H]</strong> เหลืองบ £1.4m!)</em></p>
+                    <p>👑 <strong>จัด 11 ตัวจริง &amp; กัปตัน GW15:</strong> ส่ง <strong>Kinský + Van Hecke (เยือน HUL, FDR 2)</strong>, <strong>Barnes (เยือน IPS, FDR 2)</strong>, <strong>N.Jackson + McGinn (เยือน COV, FDR 2)</strong> ลงตัวจริง ดรอป <strong>Bogle (LIV A)</strong> + <strong>Tavernier/Evanilson (ARS A)</strong> ➔ ล็อกกัปตัน <strong>Wirtz (C • Form 9.2 รับ LEE H)</strong> หรือ <strong>Barnes (VC • เยือน IPS, FDR 2)</strong>!</p>
+                `;
+            } else if (nextGw === 14) {
                 html = `
                     <p>🚨 <strong>ด่วน! เดดไลน์ GW14 วันนี้ (เสาร์ 5 ธ.ค.) เวลา 18:00 น. — มี 2 FTs + งบ £2.1m (ฟิตครบ 15 คน!):</strong> GW13 Official กวาด <strong>52 แต้ม</strong> (ชนะค่าเฉลี่ยโลก 43 อยู่ +9p • <strong>ลูกศรเขียว 5 สัปดาห์ติด!</strong>) พุ่งขึ้น <strong>อันดับ #3 Phase 2 (159p • ห่างที่ 2 แค่ 2 แต้ม!)</strong> และรั้ง <strong>#5 ตารางรวม (731p • Top 25% ของโลก)</strong>!</p>
                     <p>🔄 <strong>สูตรย้ายตัวแนะนำ #1 (ใช้ 1 FT • 0 Hit):</strong> ขาย <strong>Rogers (£8.1m • CHE Form 2.8 เจอ LIV [H] ต่อด้วย MCI [A]!) ➔ ซื้อ Harvey Barnes (£6.2m • NEW Form 8.2 • 75 แต้มรวม)</strong> เจอโปรแกรมเขียว 2 นัดติด (<strong>SUN [H, FDR 2] + IPS [A, FDR 2]</strong>) เหลืองบอู้ฟู่ <strong>£4.0m</strong> + ยังเหลือ <strong>2 FTs ใน GW15</strong>!</p>
@@ -1954,9 +1960,9 @@
 
             const badge = document.getElementById('transfer-presets-gw-badge');
             if (badge) {
-                if (nextGw === 14) {
-                    badge.innerText = `GW14 • เดดไลน์วันนี้ 18:00 น.! 🚨 (${ft} FTs • £${bank.toFixed(1)}m)`;
-                    badge.className = 'text-[11px] bg-rose-100 text-rose-900 border border-rose-300 px-2.5 py-0.5 rounded-full font-bold';
+                if (nextGw === 15) {
+                    badge.innerText = `GW15 • เสาร์ 12 ธ.ค. 20:30 น. (${ft} FTs • งบ £${bank.toFixed(1)}m!)`;
+                    badge.className = 'text-[11px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-2.5 py-0.5 rounded-full font-bold';
                 } else {
                     badge.innerText = `GW${nextGw} • โควตาปัจจุบัน ${ft} FT${ft > 1 ? 's' : ''} + งบ £${bank.toFixed(1)}m 🔥`;
                     badge.className = 'text-[11px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-2.5 py-0.5 rounded-full font-bold';
@@ -1967,38 +1973,37 @@
             if (!grid) return;
 
             const colwill = (fplData?.bootstrap?.elements || []).find(p => p.id === 149 || p.web_name === 'Colwill');
-            const hill = (fplData?.bootstrap?.elements || []).find(p => p.id === 60 || p.web_name === 'Hill');
-            const rogers = (fplData?.bootstrap?.elements || []).find(p => p.id === 40 || p.web_name === 'Rogers');
-            const barnes = (fplData?.bootstrap?.elements || []).find(p => p.id === 453 || p.web_name === 'Barnes');
+            const vuskovic = (fplData?.bootstrap?.elements || []).find(p => p.id === 504 || p.web_name === 'Vuskovic');
+            const jackson = (fplData?.bootstrap?.elements || []).find(p => p.id === 166 || p.web_name === 'N.Jackson');
+            const isak = (fplData?.bootstrap?.elements || []).find(p => p.id === 379 || p.web_name === 'Isak');
 
             const cPrice = colwill ? (colwill.now_cost / 10).toFixed(1) : '4.8';
-            const hPrice = hill ? (hill.now_cost / 10).toFixed(1) : '5.8';
-            const hPts = hill?.total_points || 68;
-            const hBank = (bank + parseFloat(cPrice) - parseFloat(hPrice)).toFixed(1);
+            const vPrice = vuskovic ? (vuskovic.now_cost / 10).toFixed(1) : '5.4';
+            const vPts = vuskovic?.total_points || 85;
+            const vBank = (bank + parseFloat(cPrice) - parseFloat(vPrice)).toFixed(1);
 
-            const rPrice = rogers ? (rogers.now_cost / 10).toFixed(1) : '8.1';
-            const bnPrice = barnes ? (barnes.now_cost / 10).toFixed(1) : '6.2';
-            const bnPts = barnes?.total_points || 75;
-            const bnForm = barnes?.form || '8.2';
-            const bnBank = (bank + parseFloat(rPrice) - parseFloat(bnPrice)).toFixed(1);
+            const jPrice = jackson ? (jackson.now_cost / 10).toFixed(1) : '7.1';
+            const iPrice = isak ? (isak.now_cost / 10).toFixed(1) : '9.4';
+            const iPts = isak?.total_points || 68;
+            const iBank = (bank + parseFloat(jPrice) - parseFloat(iPrice)).toFixed(1);
 
             grid.innerHTML = `
-                <div class="glass-card bg-emerald-50/75 p-3.5 rounded-xl border border-emerald-300 hover:border-emerald-500 transition cursor-pointer" onclick="applyPresetTransfer('ROGERS_TO_BARNES')">
+                <div class="glass-card bg-emerald-50/75 p-3.5 rounded-xl border border-emerald-300 hover:border-emerald-500 transition cursor-pointer" onclick="applyPresetTransfer('COLWILL_TO_VUSKOVIC')">
                     <div class="flex justify-between items-center text-xs mb-1.5">
-                        <span class="font-bold text-emerald-900">สูตร 1: คว้า Barnes (Form ${bnForm} • 75p) + เก็บ 1 FT (แนะนำ ⭐)</span>
+                        <span class="font-bold text-emerald-900">สูตร 1: อัปเกรดแนวรับเป็น Vuskovic (${vPts}p) (แนะนำ ⭐)</span>
                         <span class="bg-emerald-200/80 text-emerald-950 border border-emerald-300 text-[10px] px-1.5 py-0.5 rounded font-semibold">1/${ft} FT (0 Hit)</span>
                     </div>
-                    <p class="text-xs text-slate-800"><strong>Rogers</strong> (£${rPrice}m • CHE ชน LIV/MCI) ➔ <strong>Barnes</strong> (£${bnPrice}m • NEW)</p>
-                    <p class="text-[11px] text-slate-600 mt-1">หนีคิวหนักเชลซีเข้าปีกฟอร์มฮอต (${bnPts} แต้ม) ลุยคิวเขียว 2 นัดติด (SUN H, IPS A [FDR 2]) เหลืองบอู้ฟู่ <strong>£${bnBank}m</strong> + เหลือ ${Math.min(5, ft)} FTs ใน GW15!</p>
+                    <p class="text-xs text-slate-800"><strong>Colwill</strong> (£${cPrice}m • เยือน MCI) ➔ <strong>Vuskovic</strong> (£${vPrice}m • BHA)</p>
+                    <p class="text-[11px] text-slate-600 mt-1">เปลี่ยนกองหลังเชลซีเข้าเซ็นเตอร์ไบรท์ตัน (${vPts} แต้มรวม) เปิดบ้านรับ EVE ต่อด้วย IPS (FDR 2) เหลืองบอู้ฟู่ <strong>£${vBank}m</strong> + เหลือ ${Math.min(5, ft)} FTs ใน GW16!</p>
                 </div>
 
-                <div class="glass-card bg-sky-50/75 p-3.5 rounded-xl border border-sky-300 hover:border-sky-500 transition cursor-pointer" onclick="applyPresetTransfer('COLWILL_TO_HILL')">
+                <div class="glass-card bg-sky-50/75 p-3.5 rounded-xl border border-sky-300 hover:border-sky-500 transition cursor-pointer" onclick="applyPresetTransfer('NJACKSON_TO_ISAK')">
                     <div class="flex justify-between items-center text-xs mb-1.5">
-                        <span class="font-bold text-sky-900">สูตร 2: เสริมแนวรับบอร์นมัธรับ HUL (H, FDR 2)</span>
+                        <span class="font-bold text-sky-900">สูตร 2: ทุ่มงบ £${bank.toFixed(1)}m ดึง Isak ลุยคิวเหย้า!</span>
                         <span class="bg-sky-200/80 text-sky-950 border border-sky-300 text-[10px] px-1.5 py-0.5 rounded font-semibold">1/${ft} FT (0 Hit)</span>
                     </div>
-                    <p class="text-xs text-slate-800"><strong>Colwill</strong> (£${cPrice}m • CHE ชน LIV/MCI) ➔ <strong>Hill</strong> (£${hPrice}m • BOU)</p>
-                    <p class="text-[11px] text-slate-600 mt-1">เปลี่ยนกองหลังเชลซีเข้าตัวหลักบอร์นมัธ (${hPts} แต้ม • Form 7.5) เปิดบ้านรับ HUL (FDR 2) เหลืองบ <strong>£${hBank}m</strong> (หรือทำคู่กับ Barnes ใช้ 2 FTs เหลือ £3.0m!)</p>
+                    <p class="text-xs text-slate-800"><strong>N.Jackson</strong> (£${jPrice}m • AVL) ➔ <strong>Isak</strong> (£${iPrice}m • LIV)</p>
+                    <p class="text-[11px] text-slate-600 mt-1">คว้าดาวยิงลิเวอร์พูล (${iPts} แต้ม) ลุยคิวเหย้า 2 นัดติด (LEE H, TOT H) ต่อด้วย HUL (A, FDR 2) เหลืองบ <strong>£${iBank}m</strong> + เหลือ ${Math.min(5, ft)} FTs ใน GW16!</p>
                 </div>
 
                 <div class="glass-card bg-violet-50/75 p-3.5 rounded-xl border border-violet-300 hover:border-violet-500 transition cursor-pointer" onclick="applyPresetTransfer('ROLL_FT')">
@@ -2007,7 +2012,7 @@
                         <span class="bg-violet-200/80 text-violet-950 border border-violet-300 text-[10px] px-1.5 py-0.5 rounded font-semibold">0 Transfer ➔ ${Math.min(5, ft + 1)} FTs</span>
                     </div>
                     <p class="text-xs text-slate-800"><strong>เก็บ ${ft} FTs ไว้</strong> ➔ สะสมเป็น <strong>${Math.min(5, ft + 1)} FTs ใน GW${nextGw + 1}</strong></p>
-                    <p class="text-[11px] text-slate-600 mt-1">15 คนฟิต 100% + มี 7 ตัวเจอโปรแกรมเขียว FDR 2 ดรอปคู่ CHE (ชน LIV) ไว้สำรองแล้วถือ ${Math.min(5, ft + 1)} FTs + £${bank.toFixed(1)}m ลุย GW15!</p>
+                    <p class="text-[11px] text-slate-600 mt-1">15 คนฟิต 100% ส่ง Kinský+Van Hecke (HUL A), Barnes (IPS A), N.Jackson+McGinn (COV A) ลงลุย แล้วถือ ${Math.min(5, ft + 1)} FTs + £${bank.toFixed(1)}m ลุย GW16!</p>
                 </div>
             `;
         }
@@ -2187,6 +2192,12 @@
                 if (colwill) selectTransferOut(colwill.id);
                 if (vuskovic) selectTransferIn(vuskovic.id);
                 showToast('จำลอง: ขาย Colwill (£4.8m) ➔ ซื้อ Vuskovic (£5.3m • BHA) เหลืองบ £1.7m!', true);
+            } else if (preset === 'NJACKSON_TO_ISAK') {
+                const jackson = (fplData?.bootstrap?.elements || []).find(p => p.id === 166 || p.web_name === 'N.Jackson');
+                const isak = (fplData?.bootstrap?.elements || []).find(p => p.id === 379 || p.web_name === 'Isak');
+                if (jackson) selectTransferOut(jackson.id);
+                if (isak) selectTransferIn(isak.id);
+                showToast('จำลองสูตร 2: ขาย N.Jackson (£7.1m) ➔ ซื้อ Isak (£9.4m • LIV รับ LEE H) เหลืองบ £1.4m!', true);
             } else if (preset === 'COLWILL_TO_HILL') {
                 const colwill = (fplData?.bootstrap?.elements || []).find(p => p.id === 149 || p.web_name === 'Colwill');
                 const hill = (fplData?.bootstrap?.elements || []).find(p => p.id === 60 || p.web_name === 'Hill');

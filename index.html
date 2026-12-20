@@ -8,10 +8,10 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <meta name="version" content="20261219_1050">
+    <meta name="version" content="20261220_1215">
     
     <!-- Load embedded initial dataset (Ensures 100% offline & local file:// support) -->
-    <script src="fpl_data.js?v=20261219_1050"></script>
+    <script src="fpl_data.js?v=20261220_1215"></script>
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -325,9 +325,9 @@
                 <div>
                     <h1 class="text-base lg:text-lg font-bold tracking-wide flex flex-wrap items-center gap-2">
                         <span class="brand-gradient-text text-transparent bg-clip-text bg-gradient-to-r from-violet-700 via-teal-700 to-sky-700">FPL Strategy Dashboard</span>
-                        <span id="current-gw-status-badge" class="text-xs bg-emerald-100 text-emerald-900 px-2.5 py-0.5 rounded-full border border-emerald-300 font-semibold">GW<span id="current-gw-label">15</span> Official ✅</span>
+                        <span id="current-gw-status-badge" class="text-xs bg-amber-100 text-amber-950 px-2.5 py-0.5 rounded-full border border-amber-300 font-bold">GW<span id="current-gw-label">16</span> Live ⚡</span>
                     </h1>
-                    <p class="text-xs text-slate-600">Team: <span id="header-team-name" class="text-slate-900 font-semibold">Keekee</span> | Manager: <span id="header-manager-name" class="text-slate-700 font-medium">Ryu Onizuka</span> <span id="header-updated-time" class="text-[11px] text-sky-900 ml-1.5 bg-sky-100/90 px-2 py-0.5 rounded-md border border-sky-300 font-medium">อัปเดตล่าสุด: GW15 Official (833 แต้ม)</span></p>
+                    <p class="text-xs text-slate-600">Team: <span id="header-team-name" class="text-slate-900 font-semibold">Keekee</span> | Manager: <span id="header-manager-name" class="text-slate-700 font-medium">Ryu Onizuka</span> <span id="header-updated-time" class="text-[11px] text-sky-900 ml-1.5 bg-sky-100/90 px-2 py-0.5 rounded-md border border-sky-300 font-medium">อัปเดตล่าสุด: GW16 Live (893 แต้ม)</span></p>
                 </div>
             </div>
 
@@ -374,35 +374,35 @@
             <div class="glass-card bg-emerald-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-emerald-400">
                 <span class="text-xs text-slate-600 font-medium">คะแนนรวม (Overall)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-overall-pts" class="text-xl font-black text-emerald-950">833</span>
+                    <span id="stat-overall-pts" class="text-xl font-black text-emerald-950">893</span>
                     <span class="text-[11px] text-emerald-800 font-semibold">pts</span>
                 </div>
             </div>
             <div class="glass-card bg-sky-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-sky-400">
-                <span class="text-xs text-slate-600 font-medium">คะแนน GW<span id="stat-gw-num">15</span></span>
+                <span class="text-xs text-slate-600 font-medium">คะแนน GW<span id="stat-gw-num">16</span></span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-gw-pts" class="text-xl font-black text-sky-900">68</span>
-                    <span id="stat-gw-avg-badge" class="text-[10px] text-sky-800 font-semibold">Avg 55</span>
+                    <span id="stat-gw-pts" class="text-xl font-black text-sky-900">60</span>
+                    <span id="stat-gw-avg-badge" class="text-[10px] text-sky-800 font-semibold">Avg 38 • Live</span>
                 </div>
             </div>
             <div class="glass-card bg-rose-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-rose-400">
                 <span class="text-xs text-slate-600 font-medium">อันดับรวม (Overall Rank)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-overall-rank" class="text-base font-bold text-rose-950">3.2M</span>
+                    <span id="stat-overall-rank" class="text-base font-bold text-rose-950">2.6M</span>
                     <i class="fa-solid fa-arrow-trend-up text-xs text-emerald-600"></i>
                 </div>
             </div>
             <div class="glass-card bg-amber-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-amber-400">
                 <span class="text-xs text-slate-600 font-medium">มูลค่าทีม (Team Value)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-team-value" class="text-lg font-bold text-amber-950">£102.8m</span>
+                    <span id="stat-team-value" class="text-lg font-bold text-amber-950">£102.9m</span>
                     <i class="fa-solid fa-coins text-xs text-amber-600"></i>
                 </div>
             </div>
             <div class="glass-card bg-teal-50/85 p-3.5 rounded-2xl flex flex-col justify-between border-l-4 border-l-teal-400">
                 <span class="text-xs text-slate-600 font-medium">งบในคลัง (Bank)</span>
                 <div class="flex items-baseline justify-between mt-1.5">
-                    <span id="stat-bank" class="text-lg font-bold text-teal-950">£3.1m</span>
+                    <span id="stat-bank" class="text-lg font-bold text-teal-950">£1.8m</span>
                     <span class="text-[11px] text-teal-800 font-medium">In Bank</span>
                 </div>
             </div>
@@ -410,7 +410,7 @@
                 <span class="text-xs text-slate-600 font-medium">สิทธิ์เปลี่ยนตัวฟรี (FT)</span>
                 <div class="flex items-baseline justify-between gap-1 mt-1.5 flex-wrap">
                     <span id="stat-free-transfers" class="text-lg font-black text-indigo-950">2 FTs</span>
-                    <span id="stat-ft-badge" class="text-[10px] bg-rose-100 text-rose-900 border border-rose-300 px-1.5 py-0.5 rounded-md font-bold">GW16 วันนี้ 18:00! 🚨</span>
+                    <span id="stat-ft-badge" class="text-[10px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-1.5 py-0.5 rounded-md font-bold">GW17 เสาร์ 26 ธ.ค. 18:00 🔥</span>
                 </div>
             </div>
         </div>
@@ -1230,6 +1230,9 @@
                 } else if (nextGw === 12) {
                     badge.innerText = `GW12 • เดดไลน์เช้ามืดเสาร์ 01:30 น.! 🚨`;
                     badge.className = 'text-[10px] bg-rose-100 text-rose-900 px-2.5 py-0.5 rounded-full border border-rose-300 font-bold shrink-0';
+                } else if (nextGw === 17) {
+                    badge.innerText = `GW17 • เสาร์ 26 ธ.ค. 18:00 น.! 🔥`;
+                    badge.className = 'text-[10px] bg-emerald-100 text-emerald-900 px-2.5 py-0.5 rounded-full border border-emerald-300 font-bold shrink-0';
                 } else if (nextGw === 16) {
                     badge.innerText = `GW16 • เดดไลน์วันนี้ 18:00 น.! 🚨`;
                     badge.className = 'text-[10px] bg-rose-100 text-rose-900 px-2.5 py-0.5 rounded-full border border-rose-300 font-bold shrink-0';
@@ -1243,7 +1246,13 @@
             if (!container) return;
 
             let html = '';
-            if (nextGw === 16) {
+            if (nextGw === 17) {
+                html = `
+                    <p>⚡ <strong>GW16 Live — พุ่งกระฉูด 60 แต้มจากแค่ 6 ตัวแรก! (+22p เหนือ Avg 38 • Top 15% ของวีค!):</strong> ดีล <strong>Konsa ➔ Hill (5p, 1A)</strong> มาทันที! บวก <strong>Haaland (C ×2) 26p</strong> (2G+3B) + <strong>Barnes 18p</strong> (2G+1A+3B) + <strong>Wirtz 6p</strong> (1A+1B) + <strong>Tavernier 3p</strong> + <strong>Evanilson 2p</strong> พาอันดับโลกพุ่ง <strong>3.2M ➔ 2.6M</strong> ขึ้น <strong>#2 SMBC Phase 2 (321p • ตาม #1 แค่ 14p!)</strong> และ <strong>#4 Classic (893p)</strong>!</p>
+                    <p>🔥 <strong>คืนนี้ (อา. 20 ธ.ค.) &amp; เช้ามืดอังคารรอโกยแต้มอีก 5 ตัวจริง!:</strong> <strong>21:00 น.</strong> 3 ประสานไบรท์ตัน <strong>De Cuyper + Vuskovic + Groß (รับ IPS H, FDR 2!)</strong> | <strong>23:30 น.</strong> <strong>Raya (รับ MUN H, FDR 2!)</strong> | <strong>เช้ามืดอังคาร 03:00 น.</strong> <strong>N.Jackson (เยือน CHE A, FDR 4)</strong> <em>(หมายเหตุ: สำรอง <strong>Bogle 7p [CS+1B]</strong>, <strong>Van Hecke 3p</strong>, <strong>Kinský 2p</strong>)</em></p>
+                    <p>🚀 <strong>แผนล่วงหน้า GW17 (เสาร์ 26 ธ.ค. 18:00 น. • มี 2 FTs + งบ £1.8m • ฟิตครบ 15 คน):</strong> <strong>สูตร 1 (แนะนำ ⭐)</strong> ใช้ 1 FT ขาย <strong>McGinn (£5.3m • AVL เจอ LEE/LIV/BOU) ➔ O.Dango (£6.3m • BRE, Form 7.0, 3x FDR 2: IPS A, COV A, CRY H!)</strong> เหลืองบ ~£0.8m + <strong>2 FTs ใน GW18</strong> หรือ <strong>Roll เป็น 3 FTs</strong>! <em>(⚠️ วางเป้ากด <strong>Free Hit 1</strong> ใน GW18–19 ก่อนหมดเขตครึ่งแรก!)</em></p>
+                `;
+            } else if (nextGw === 16) {
                 html = `
                     <p>🎉 <strong>GW15 Official ✅ กวาด 68 แต้ม (+13p เหนือ Avg 55 • Top 25% ของวีค!):</strong> <strong>N.Jackson ระเบิดฟอร์ม 20p</strong> (3G+1A+CS+3B) + <strong>Haaland (C) 12p</strong> + <strong>Groß 10p</strong> (1G+3B) + <strong>McGinn 6p</strong> + <strong>Bogle 6p</strong> (CS) ดันแต้มรวมพุ่ง <strong>833p (#5 Classic)</strong> และเกาะ <strong>#5 Phase 2 (261p • ตามที่ 4 แค่ 1p และที่ 3 แค่ 2p!)</strong></p>
                     <p>🚨 <strong>ด่วน! เดดไลน์ GW16 วันนี้ (เสาร์ 19 ธ.ค.) เวลา 18:00 น. — มี 2 FTs + งบ £3.1m (ฟิตครบ 15 คน!):</strong> จุดอ่อนหลักคือ <strong>Konsa (£4.6m)</strong> ที่หลุดตัวจริง 2 จาก 3 นัดหลัง ➔ แนะนำใช้ 1 FT ย้าย <strong>Konsa ➔ Hill (£5.9m • BOU, Form 7.0, 77p • รับ COV [H, FDR 2])</strong> หรือ <strong>Calafiori (£5.6m • ARS, 4 นัดเขียวติด FDR 2: MUN H, CRY A, FUL A, IPS H!)</strong></p>
@@ -1348,6 +1357,9 @@
             if (ftBadge) {
                 if (currentGw === 11) {
                     ftBadge.innerText = `GW12: มี ${ftCount} FTs ลุย! 🔥`;
+                    ftBadge.className = 'text-[10px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-1.5 py-0.5 rounded-md font-bold';
+                } else if (currentGw === 16) {
+                    ftBadge.innerText = `GW17: เสาร์ 26 ธ.ค. 18:00 🔥`;
                     ftBadge.className = 'text-[10px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-1.5 py-0.5 rounded-md font-bold';
                 } else if (currentGw === 15) {
                     ftBadge.innerText = `GW16 วันนี้ 18:00! 🚨`;
@@ -1972,7 +1984,10 @@
 
             const badge = document.getElementById('transfer-presets-gw-badge');
             if (badge) {
-                if (nextGw === 16) {
+                if (nextGw === 17) {
+                    badge.innerText = `GW17 • เสาร์ 26 ธ.ค. 18:00 น. (${ft} FTs • งบ £${bank.toFixed(1)}m)`;
+                    badge.className = 'text-[11px] bg-emerald-100 text-emerald-900 border border-emerald-300 px-2.5 py-0.5 rounded-full font-bold';
+                } else if (nextGw === 16) {
                     badge.innerText = `GW16 • เดดไลน์วันนี้ 18:00 น.! 🚨 (${ft} FTs • งบ £${bank.toFixed(1)}m)`;
                     badge.className = 'text-[11px] bg-rose-100 text-rose-900 border border-rose-300 px-2.5 py-0.5 rounded-full font-bold';
                 } else {
@@ -1984,35 +1999,38 @@
             const grid = document.getElementById('transfer-presets-grid');
             if (!grid) return;
 
-            const konsa = (fplData?.bootstrap?.elements || []).find(p => p.id === 31 || p.web_name === 'Konsa');
-            const hill = (fplData?.bootstrap?.elements || []).find(p => p.id === 60 || p.web_name === 'Hill');
-            const calafiori = (fplData?.bootstrap?.elements || []).find(p => p.id === 8 || p.web_name === 'Calafiori');
-            const kPrice = konsa ? (konsa.now_cost / 10).toFixed(1) : '4.6';
-            const hPrice = hill ? (hill.now_cost / 10).toFixed(1) : '5.9';
-            const hPts = hill?.total_points || 77;
-            const hForm = hill?.form || '7.0';
-            const hBank = (bank + parseFloat(kPrice) - parseFloat(hPrice)).toFixed(1);
-            const cPrice = calafiori ? (calafiori.now_cost / 10).toFixed(1) : '5.6';
-            const cPts = calafiori?.total_points || 65;
-            const cBank = (bank + parseFloat(kPrice) - parseFloat(cPrice)).toFixed(1);
+            const mcginn = (fplData?.bootstrap?.elements || []).find(p => p.id === 45 || p.web_name === 'McGinn');
+            const odango = (fplData?.bootstrap?.elements || []).find(p => p.id === 95 || p.web_name === 'O.Dango');
+            const evanilson = (fplData?.bootstrap?.elements || []).find(p => p.id === 79 || p.web_name === 'Evanilson');
+            const dcl = (fplData?.bootstrap?.elements || []).find(p => p.id === 346 || p.web_name === 'Calvert-Lewin');
+            const mPrice = mcginn ? (mcginn.now_cost / 10).toFixed(1) : '5.3';
+            const oPrice = odango ? (odango.now_cost / 10).toFixed(1) : '6.3';
+            const oPts = odango?.total_points || 68;
+            const oForm = odango?.form || '7.0';
+            const oBank = (bank + parseFloat(mPrice) - parseFloat(oPrice)).toFixed(1);
+            const ePrice = evanilson ? (evanilson.now_cost / 10).toFixed(1) : '6.8';
+            const dPrice = dcl ? (dcl.now_cost / 10).toFixed(1) : '6.4';
+            const dPts = dcl?.total_points || 83;
+            const dForm = dcl?.form || '7.3';
+            const dBank = (bank + parseFloat(ePrice) - parseFloat(dPrice)).toFixed(1);
 
             grid.innerHTML = `
-                <div class="glass-card bg-emerald-50/75 p-3.5 rounded-xl border border-emerald-300 hover:border-emerald-500 transition cursor-pointer" onclick="applyPresetTransfer('KONSA_TO_HILL')">
+                <div class="glass-card bg-emerald-50/75 p-3.5 rounded-xl border border-emerald-300 hover:border-emerald-500 transition cursor-pointer" onclick="applyPresetTransfer('MCGINN_TO_ODANGO')">
                     <div class="flex justify-between items-center text-xs mb-1.5">
-                        <span class="font-bold text-emerald-900">สูตร 1: ปลด Konsa ดึง Hill ฟอร์มแรง (แนะนำ ⭐)</span>
+                        <span class="font-bold text-emerald-900">สูตร 1: ปลด McGinn ดึง O.Dango โปรแกรมทอง (แนะนำ ⭐)</span>
                         <span class="bg-emerald-200/80 text-emerald-950 border border-emerald-300 text-[10px] px-1.5 py-0.5 rounded font-semibold">1/${ft} FT (0 Hit)</span>
                     </div>
-                    <p class="text-xs text-slate-800"><strong>Konsa</strong> (£${kPrice}m • หลุดตัวจริง) ➔ <strong>Hill</strong> (£${hPrice}m • BOU)</p>
-                    <p class="text-[11px] text-slate-600 mt-1">กองหลังฟอร์มฮอต (${hPts}p, Form ${hForm}, ลงครบทุกนาที!) ลุยคิวเขียว <strong>COV (H, FDR 2)</strong> และ CRY (A, FDR 2) เหลืองบ <strong>£${hBank}m</strong> + เหลือ ${Math.min(5, ft)} FTs ใน GW17!</p>
+                    <p class="text-xs text-slate-800"><strong>McGinn</strong> (£${mPrice}m • AVL) ➔ <strong>O.Dango</strong> (£${oPrice}m • BRE)</p>
+                    <p class="text-[11px] text-slate-600 mt-1">มิดฟิลด์ฟอร์มฮอตสุด (${oPts}p, Form ${oForm}) ลุยโปรแกรมทอง <strong>3x FDR 2: IPS (A), COV (A), CRY (H)</strong> เหลืองบราว <strong>£${oBank}m</strong> + เหลือ ${Math.min(5, ft)} FTs!</p>
                 </div>
 
-                <div class="glass-card bg-violet-50/75 p-3.5 rounded-xl border border-violet-300 hover:border-violet-500 transition cursor-pointer" onclick="applyPresetTransfer('KONSA_TO_CALAFIORI')">
+                <div class="glass-card bg-violet-50/75 p-3.5 rounded-xl border border-violet-300 hover:border-violet-500 transition cursor-pointer" onclick="applyPresetTransfer('EVANILSON_TO_DCL')">
                     <div class="flex justify-between items-center text-xs mb-1.5">
-                        <span class="font-bold text-violet-900">สูตร 2: ขยับรับ 4 นัดเขียวติด ARS</span>
+                        <span class="font-bold text-violet-900">สูตร 2: เสริม Calvert-Lewin ฟอร์มโหด</span>
                         <span class="bg-violet-200/80 text-violet-950 border border-violet-300 text-[10px] px-1.5 py-0.5 rounded font-semibold">1/${ft} FT (0 Hit)</span>
                     </div>
-                    <p class="text-xs text-slate-800"><strong>Konsa</strong> (£${kPrice}m • ARS สำรอง) ➔ <strong>Calafiori</strong> (£${cPrice}m • ARS)</p>
-                    <p class="text-[11px] text-slate-600 mt-1">เก็บโควตาอาร์เซนอล (${cPts}p) เกาะโปรแกรมทอง <strong>4x FDR 2: MUN (H), CRY (A), FUL (A), IPS (H)</strong> เหลืองบ <strong>£${cBank}m</strong> + เหลือ ${Math.min(5, ft)} FTs!</p>
+                    <p class="text-xs text-slate-800"><strong>Evanilson</strong> (£${ePrice}m • BOU) ➔ <strong>Calvert-Lewin</strong> (£${dPrice}m • LEE)</p>
+                    <p class="text-[11px] text-slate-600 mt-1">กองหน้าฟอร์มแรงสุด (${dPts}p, Form ${dForm}) ลุย AVL (A,3), HUL (A,3), EVE (H,3) เหลืองบราว <strong>£${dBank}m</strong> + เหลือ ${Math.min(5, ft)} FTs!</p>
                 </div>
 
                 <div class="glass-card bg-sky-50/75 p-3.5 rounded-xl border border-sky-300 hover:border-sky-500 transition cursor-pointer" onclick="applyPresetTransfer('ROLL_FT')">
@@ -2021,7 +2039,7 @@
                         <span class="bg-sky-200/80 text-sky-950 border border-sky-300 text-[10px] px-1.5 py-0.5 rounded font-semibold">0 Transfer ➔ ${Math.min(5, ft + 1)} FTs</span>
                     </div>
                     <p class="text-xs text-slate-800"><strong>เก็บ ${ft} FTs ไว้</strong> ➔ สะสมเป็น <strong>${Math.min(5, ft + 1)} FTs ใน GW${nextGw + 1}</strong></p>
-                    <p class="text-[11px] text-slate-600 mt-1">11 ตัวจริงพร้อมชน GW16 (3 BHA รับ IPS, 2 BOU รับ COV, Bogle รับ FUL, Raya รับ MUN, Haaland C รับ HUL) เก็บ <strong>${Math.min(5, ft + 1)} FTs</strong> ไว้ปรับใหญ่ช่วงก่อน FH1!</p>
+                    <p class="text-[11px] text-slate-600 mt-1">GW17 มี 3 BHA (FUL A, FDR 2) + Raya (CRY A, FDR 2) + Haaland/Wirtz พร้อมลุย เก็บ <strong>${Math.min(5, ft + 1)} FTs</strong> ไว้ปรับใหญ่ช่วงก่อน <strong>FH1 (หมดเขต GW19)</strong>!</p>
                 </div>
             `;
         }
@@ -2201,6 +2219,18 @@
                 if (colwill) selectTransferOut(colwill.id);
                 if (vuskovic) selectTransferIn(vuskovic.id);
                 showToast('จำลอง: ขาย Colwill (£4.8m) ➔ ซื้อ Vuskovic (£5.3m • BHA) เหลืองบ £1.7m!', true);
+            } else if (preset === 'MCGINN_TO_ODANGO') {
+                const mcginn = (fplData?.bootstrap?.elements || []).find(p => p.id === 45 || p.web_name === 'McGinn');
+                const odango = (fplData?.bootstrap?.elements || []).find(p => p.id === 95 || p.web_name === 'O.Dango');
+                if (mcginn) selectTransferOut(mcginn.id);
+                if (odango) selectTransferIn(odango.id);
+                showToast('จำลองสูตร 1 (แนะนำ ⭐): ขาย McGinn (£5.3m) ➔ ซื้อ O.Dango (£6.3m • BRE 3x FDR 2, Form 7.0) เหลืองบราว £0.8m!', true);
+            } else if (preset === 'EVANILSON_TO_DCL') {
+                const evanilson = (fplData?.bootstrap?.elements || []).find(p => p.id === 79 || p.web_name === 'Evanilson');
+                const dcl = (fplData?.bootstrap?.elements || []).find(p => p.id === 346 || p.web_name === 'Calvert-Lewin');
+                if (evanilson) selectTransferOut(evanilson.id);
+                if (dcl) selectTransferIn(dcl.id);
+                showToast('จำลองสูตร 2: ขาย Evanilson (£6.8m) ➔ ซื้อ Calvert-Lewin (£6.4m • LEE Form 7.3) เหลืองบราว £2.2m!', true);
             } else if (preset === 'KONSA_TO_HILL') {
                 const konsa = (fplData?.bootstrap?.elements || []).find(p => p.id === 31 || p.web_name === 'Konsa');
                 const hill = (fplData?.bootstrap?.elements || []).find(p => p.id === 60 || p.web_name === 'Hill');

@@ -131,4 +131,5 @@ def update_fpl_data(team_id=DEFAULT_TEAM_ID):
 
 if __name__ == '__main__':
     t_id = int(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_TEAM_ID
-    update_fpl_data(t_id)
+    ok = update_fpl_data(t_id)
+    sys.exit(0 if ok else 1)

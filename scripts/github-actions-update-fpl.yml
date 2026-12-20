@@ -1,0 +1,97 @@
+name: Auto-Update FPL Data
+
+on:
+  schedule:
+    # 23:00 UTC Fri/Sat/Sun = 06:00 AM Asia/Bangkok Sat/Sun/Mon
+    - cron: '0 23 * * 5,6,0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fpl-auto-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest FPL data (with retries)
+        run: |
+          for attempt in 1 2 3; do
+            echo "Attempt $attempt..."
+            if python3 update_data.py 4554263; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Fetch failed, retrying in 15s..."
+              sleep 15
+            fi
+          done
+          echo "All attempts failed."
+          exit 1
+
+      - name: Check for data changes
+        id: changes
+        run: |
+          if git diff --quiet fpl_data.json fpl_data.js; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes in fpl_data.json or fpl_data.js — skipping commit."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Bump cache version in index.html
+        if: steps.changes.outputs.changed == 'true'
+        id: bump
+        run: |
+          VER=$(TZ='Asia/Bangkok' date +'%Y%m%d_%H%M')
+          GW=$(python3 -c "import json; print(json.load(open('fpl_data.json'))['current_gw'])")
+          echo "ver=$VER" >> "$GITHUB_OUTPUT"
+          echo "gw=$GW" >> "$GITHUB_OUTPUT"
+          python3 - "$VER" <<'PY'
+          import re, sys
+          ver = sys.argv[1]
+          with open("index.html", "r", encoding="utf-8") as f:
+              html = f.read()
+          html, n1 = re.subn(
+              r'(<meta\s+name="version"\s+content=")[^"]+(")',
+              rf'\g<1>{ver}\g<2>',
+              html,
+          )
+          html, n2 = re.subn(
+              r'(src="fpl_data\.js\?v=)[^"]+(")',
+              rf'\g<1>{ver}\g<2>',
+              html,
+          )
+          if n1 == 0 or n2 == 0:
+              raise SystemExit(f"Expected version tags not found (meta={n1}, script={n2})")
+          with open("index.html", "w", encoding="utf-8") as f:
+              f.write(html)
+          print(f"Bumped index.html version to {ver} (meta={n1}, script={n2})")
+          PY
+
+      - name: Verify dashboard syntax and pastel theme
+        if: steps.changes.outputs.changed == 'true'
+        run: python3 scripts/verify_dashboard.py
+
+      - name: Commit and push updated data
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add fpl_data.json fpl_data.js index.html
+          git commit -m "chore(auto): refresh FPL data (GW${{ steps.bump.outputs.gw }} - ${{ steps.bump.outputs.ver }} BKK)"
+          git pull --rebase origin main
+          git push origin main
